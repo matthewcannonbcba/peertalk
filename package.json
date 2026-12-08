@@ -1,0 +1,8 @@
+{
+  "name": "peertalk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PeerTalk: supervised peer-conversation practice with a fictional AI peer",
+  "engines": { "node": ">=18" }
+}
